@@ -1,9 +1,25 @@
-# Hi, I'm Tariq Jameel 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Tariq%20Jameel&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Python%20Backend%20%7C%20AI%20Engineering%20%7C%20Healthcare%20AI&descAlignY=58&descSize=18" width="100%"/>
 
-**BS Software Engineering student at CECOS University, Peshawar (7th Semester, CGPA 3.11/4.00)**
-Python Backend & AI Engineering Intern candidate — remote preferred.
+<h1 align="center">Hi 👋, I'm Tariq Jameel</h1>
+<h3 align="center">BS Software Engineering Student · Python Backend & AI Engineering Intern Candidate</h3>
 
-I build practical AI-powered products, especially in healthcare. I recently completed a remote **AI Engineer Internship at TechCitySoft** (Aug–Oct 2026, 300 hours), covering Python, ML, NLP, AI APIs, prompt engineering and LLM/GenAI exposure.
+<p align="center">
+  <img src="https://avatars.githubusercontent.com/u/179527828?v=4" width="150" alt="Tariq Jameel"/>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2C9CDB&center=true&vCenter=true&width=560&lines=Python+Backend+Developer;AI+Engineering+Intern;Building+Healthcare+AI+Products;FastAPI+%7C+Flutter+%7C+LLM+APIs" alt="Typing SVG"/>
+</p>
+
+<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" width="0" height="0" alt=""/>
+
+- 🎓 **7th Semester BS Software Engineering**, CECOS University, Peshawar — CGPA **3.11/4.00**, expected graduation 2027
+- 💼 Completed a remote **AI Engineer Internship at TechCitySoft** (Aug–Oct 2026, 300 hours) — Python, ML, NLP, AI APIs, prompt engineering, LLM/GenAI
+- 🌱 Currently learning **Flask, Linux, and AI agents**
+- 💬 Ask me about **Python, FastAPI, Flutter, LLM APIs**
+- 📫 Reach me at **tariqjm143@gmail.com**
+- 📍 Peshawar, Pakistan — **remote preferred**
+- ⚡ Fun fact: **I separate deterministic safety rules from LLM features in healthcare AI**
 
 ## 🚀 Featured Projects
 
@@ -11,26 +27,34 @@ I build practical AI-powered products, especially in healthcare. I recently comp
 - **[Marketzy](https://github.com/12hurricane/Marktzy)** *(solo project)* — Two-sided Flutter marketplace with Firebase and a FastAPI/SQLAlchemy backend. Atomic stock reservation with 15-minute expiry, Stripe test-mode payments and signed webhooks.
 - **[Real-Time Chat](https://github.com/12hurricane/real_time_chat_project)** — Django Channels WebSocket chat with authentication, persistence, environment-based security configuration and CI.
 
-## 🛠️ Skills
+## 🛠️ Languages and Tools
 
-![Skills](https://skillicons.dev/icons?i=python,fastapi,django,flutter,dart,postgres,sqlite,firebase,docker,git,github,ts,react,nextjs,tailwind)
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,django,flutter,dart,postgres,sqlite,firebase,docker,git,github,ts,react,nextjs,tailwind" alt="Skills"/>
+</p>
 
 **Also:** REST APIs · SQLAlchemy · LLM API integration (Groq, Gemini, Hugging Face, Ollama) · Prompt design · pytest · GitHub Actions
 
 ## 📊 GitHub Stats
 
-![Tariq's GitHub stats](https://github-readme-stats.vercel.app/api?username=12hurricane&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=12hurricane&layout=compact&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=12hurricane&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=12hurricane&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+</p>
 
 ## 🔥 Contribution Streak
 
-![GitHub streak](https://streak-stats.demolab.com?user=12hurricane&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=12hurricane&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+</p>
 
-## 📫 Connect
+## 📫 Connect With Me
 
-- GitHub: https://github.com/12hurricane
-- Email: tariqjm143@gmail.com
-- Location: Peshawar, Pakistan (remote preferred)
+<p align="left">
+  <a href="https://github.com/12hurricane"><img src="https://skillicons.dev/icons?i=github" width="40" alt="GitHub"/></a>
+  <a href="mailto:tariqjm143@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="40" alt="Email"/></a>
+</p>
 
 *Currently seeking Python Backend / AI Engineer / Junior Software Engineer internships.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%"/>
