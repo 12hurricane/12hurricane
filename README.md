@@ -53,6 +53,7 @@
 <p align="left">
   <a href="https://github.com/12hurricane"><img src="https://skillicons.dev/icons?i=github" width="40" alt="GitHub"/></a>
   <a href="mailto:tariqjm143@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="40" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/tariq-khattak-43b923257"><img src="https://skillicons.dev/icons?i=linkedin" width="40" alt="LinkedIn"/></a>
 </p>
 
 *Currently seeking Python Backend / AI Engineer / Junior Software Engineer internships.*
