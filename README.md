@@ -4,7 +4,7 @@
 <h3 align="center">BS Software Engineering Student · Python Backend & AI Engineering Intern Candidate</h3>
 
 <p align="center">
-  <img src="https://avatars.githubusercontent.com/u/179527828?v=4" width="150" alt="Tariq Jameel"/>
+  <img src="https://avatars.githubusercontent.com/u/179527828?s=400&v=4" width="180" alt="Tariq Jameel"/>
 </p>
 
 <p align="center">
