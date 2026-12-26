@@ -27,13 +27,27 @@
 - **[Marketzy](https://github.com/12hurricane/Marktzy)** *(solo project)* — Two-sided Flutter marketplace with Firebase and a FastAPI/SQLAlchemy backend. Atomic stock reservation with 15-minute expiry, Stripe test-mode payments and signed webhooks.
 - **[Real-Time Chat](https://github.com/12hurricane/real_time_chat_project)** — Django Channels WebSocket chat with authentication, persistence, environment-based security configuration and CI.
 
+
+## 🏥 Healthcare Business Process Automation Portfolio (n8n)
+
+Business automation solutions built, tested with synthetic data, and published in n8n Cloud — Google Sheets + Gmail + JavaScript:
+
+- **[Patient Intake & Urgent Alerts](https://github.com/12hurricane/patient-intake-urgent-alerts-n8n)** — Faster patient handling
+- **[Clinic Waitlist Backfill](https://github.com/12hurricane/clinic-waitlist-backfill-n8n)** — Better appointment utilization
+- **[Pharmacy Expiry & Refill Alert](https://github.com/12hurricane/pharmacy-expiry-refill-alert-n8n)** — Reduced inventory losses
+- **[Emergency Blood Donor Finder](https://github.com/12hurricane/emergency-blood-donor-finder-n8n)** — Compatibility, 90-day eligibility, WhatsApp alert, 2-hour escalation
+- **[Blood Donor Confirmation & Cooldown](https://github.com/12hurricane/blood-donor-confirmation-cooldown-n8n)** — Thank-you + next eligible date
+- **[Healthcare Business Intelligence Agent](https://github.com/12hurricane/healthcare-business-intelligence-agent-n8n)** — KPIs in code, LLM explains, email report
+- **[Laboratory Report Automation](https://github.com/12hurricane/laboratory-report-automation-n8n)** — Reference-range flags, report email, critical alert
+- **[Assignment Deadline Guard](https://github.com/12hurricane/assignment-deadline-guard-n8n)** — Deadline reminders
+
 ## 🛠️ Languages and Tools
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,fastapi,django,flutter,dart,postgres,sqlite,firebase,docker,git,github,ts,react,nextjs,tailwind" alt="Skills"/>
 </p>
 
-**Also:** REST APIs · SQLAlchemy · LLM API integration (Groq, Gemini, Hugging Face, Ollama) · Prompt design · pytest · GitHub Actions
+**Also:** n8n workflow automation · REST APIs · SQLAlchemy · LLM API integration (Groq, Gemini, Hugging Face, Ollama) · Prompt design · pytest · GitHub Actions
 
 ## 📊 GitHub Stats
 
