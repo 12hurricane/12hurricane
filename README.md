@@ -1,14 +1,14 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Tariq%20Jameel&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Python%20Backend%20%7C%20AI%20Engineering%20%7C%20Healthcare%20AI&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Tariq%20Jameel&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20AI%20Automation%20%7C%20Python%20Backend&descAlignY=58&descSize=18" width="100%"/>
 
 <h1 align="center">Hi 👋, I'm Tariq Jameel</h1>
-<h3 align="center">BS Software Engineering Student · Python Backend & AI Engineering Intern Candidate</h3>
+<h3 align="center">Software Engineering Student · AI Automation & Python Backend Developer</h3>
 
 <p align="center">
   <img src="https://avatars.githubusercontent.com/u/179527828?s=400&v=4" width="180" alt="Tariq Jameel"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2C9CDB&center=true&vCenter=true&width=560&lines=Python+Backend+Developer;AI+Engineering+Intern;Building+Healthcare+AI+Products;FastAPI+%7C+Flutter+%7C+LLM+APIs" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2C9CDB&center=true&vCenter=true&width=560&lines=Python+Backend+Developer;AI+Engineering+Intern;Building+AI+Automation+Workflows;FastAPI+%7C+Flutter+%7C+LLM+APIs" alt="Typing SVG"/>
 </p>
 
 <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" width="0" height="0" alt=""/>
@@ -67,9 +67,9 @@ Business automation solutions built, tested with synthetic data, and published i
 <p align="left">
   <a href="https://github.com/12hurricane"><img src="https://skillicons.dev/icons?i=github" width="40" alt="GitHub"/></a>
   <a href="mailto:tariqjm143@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="40" alt="Email"/></a>
-  <a href="https://www.linkedin.com/in/tariq-khattak-43b923257"><img src="https://skillicons.dev/icons?i=linkedin" width="40" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/tariq-jameel-43b923257"><img src="https://skillicons.dev/icons?i=linkedin" width="40" alt="LinkedIn"/></a>
 </p>
 
-*Currently seeking Python Backend / AI Engineer / Junior Software Engineer internships.*
+*Currently seeking Software Engineer / Python Backend / AI Automation internships — remote preferred.*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%"/>
