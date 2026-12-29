@@ -28,9 +28,11 @@
 - **[Real-Time Chat](https://github.com/12hurricane/real_time_chat_project)** — Django Channels WebSocket chat with authentication, persistence, environment-based security configuration and CI.
 
 
-## 🏥 Healthcare Business Process Automation Portfolio (n8n)
+## 🤖 AI Automation Portfolio (n8n) — 9 Workflows
 
-Business automation solutions built, tested with synthetic data, and published in n8n Cloud — Google Sheets + Gmail + JavaScript:
+9 business automation workflows built, tested with synthetic data, and published in n8n Cloud — Google Sheets + Gmail + JavaScript. 8 healthcare operations workflows plus 1 HR workflow:
+
+- **[Employee Leave Request Automation](https://github.com/12hurricane/employee-leave-request-automation-n8n)** — Form → sheet log → employee confirmation → manager approve/reject, leave balance, overlap and weekend checks
 
 - **[Patient Intake & Urgent Alerts](https://github.com/12hurricane/patient-intake-urgent-alerts-n8n)** — Faster patient handling
 - **[Clinic Waitlist Backfill](https://github.com/12hurricane/clinic-waitlist-backfill-n8n)** — Better appointment utilization
