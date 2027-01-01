@@ -28,6 +28,12 @@
 - **[Real-Time Chat](https://github.com/12hurricane/real_time_chat_project)** — Django Channels WebSocket chat with authentication, persistence, environment-based security configuration and CI.
 
 
+## 🧠 Coded AI Systems (Python / FastAPI)
+
+- **[LLM Cost Tracker & Budget Guard](https://github.com/12hurricane/llm-cost-tracker)** — Token/cost estimation and actual-usage tracking, versioned pricing, atomic budget reservations, tenant isolation, DB API-key lifecycle, MCP tools, audit events and rate limiting. FastAPI + PostgreSQL/SQLAlchemy, 177 SQLite + 21 PostgreSQL tests in CI.
+- **[HR Policy RAG Assistant](https://github.com/12hurricane/hr-policy-rag-assistant)** — Document-grounded HR policy answers with citations, versioning, role-based access, reranking, prompt builder, query log and failure-diagnosis tests (36 tests). Sample fictional policies; extractive fallback, no production deployment claimed.
+- **[Invoice Agent](https://github.com/12hurricane/invoice-agent)** — Guardrailed agent loop (read → match PO → compare → RAG policy check → draft/clerk), human approval before any payment action, fail-closed on mismatch (15 tests). Fictional invoices.
+
 ## 🤖 AI Automation Portfolio (n8n) — 9 Workflows
 
 9 business automation workflows built, tested with synthetic data, and published in n8n Cloud — Google Sheets + Gmail + JavaScript. 8 healthcare operations workflows plus 1 HR workflow:
